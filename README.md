@@ -4,7 +4,7 @@
 Mizaan Katchera and Djilani Tliba · CY Cergy Paris Université · October 2022
 Teacher: Christophe Oguey
 
-[Report (PDF, English)](report/report.pdf) · [Code](lorenz.py) · [Original files (French)](original-fr)
+[Report (PDF)](report/report.pdf) · [Code](lorenz.py)
 
 The Lorenz system is three simple equations whose solutions are chaotic. We integrate it with two methods and compare them.
 
@@ -23,4 +23,4 @@ python lorenz.py
 
 Change `RHO`, `INIT_X`, `INIT_Y` and `INIT_Z` at the top of the file to explore other cases.
 
-The original French files are in [`original-fr/`](original-fr). The text and the code comments were translated in 2026 and the work itself is unchanged, apart from one plotting call updated for recent versions of matplotlib.
+Translated from French in 2026. The work itself is unchanged, apart from one plotting call updated for recent versions of matplotlib.
