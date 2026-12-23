@@ -1,3 +1,5 @@
+![Illustration: the Lorenz attractor](assets/banner.jpg)
+
 # Lorenz attractor
 
 **Course project in numerical methods, third year of the Bachelor in Physics.**
@@ -13,6 +15,8 @@ The Lorenz system is three simple equations whose solutions are chaotic. We inte
 * Integrates the system with fourth-order Runge-Kutta (RK4) and with Euler, both written by hand.
 * Plots the trajectories in 3D, and x, y and z over time for both methods.
 * The report also looks at the effect of small changes in the starting point and of the parameter ρ.
+
+![Left, the attractor. Right, RK4 and Euler give different trajectories from the same start](assets/lorenz.png)
 
 ## Run it
 
